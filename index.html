@@ -117,7 +117,7 @@ const links=[...document.querySelectorAll('nav a')];const observer=new Intersect
 
 const quizForm=document.getElementById('quizForm');
 const quizResult=document.getElementById('quizResult');
-function normalizeAnswer(value){return value.toLowerCase().replace(/\\s+/g,'').replace(/[.,·]/g,'').replace(/\u00a0/g,'')}
+function normalizeAnswer(value){return value.toLowerCase().replace(/\s+/g,'').replace(/[.,·]/g,'').replace(/\u00a0/g,'')}
 quizForm.addEventListener('submit',event=>{
  event.preventDefault();let score=0;
  document.querySelectorAll('.quiz-question').forEach((item,index)=>{
